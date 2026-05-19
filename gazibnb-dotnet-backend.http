@@ -1,0 +1,6 @@
+@gazibnb_dotnet_backend_HostAddress = http://localhost:5020
+
+GET {{gazibnb_dotnet_backend_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
